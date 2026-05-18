@@ -1,0 +1,158 @@
+/* =========================================
+   ESTILOS GENERALES DEL SISTEMA
+========================================= */
+/* Base común para todas las pantallas */
+body {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* Fondo para la pantalla de Bienvenida (index.php) */
+body.bg-inicio {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('imagenes/fondo_camioneta.jpg');
+}
+
+/* Fondo para el Login (login.php) */
+body.bg-login {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('imagenes/fondo_camioneta.jpg');
+}
+
+/* Fondo para el Registro (registro.php) */
+body.bg-registro {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('imagenes/fondo_excavadora.jpg');
+}
+
+/* Fondo para el Perfil (perfil.php) */
+body.bg-perfil {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('imagenes/fondo_cargavolquete.jpg');
+}
+
+.container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 500px;
+    width: 100%;
+}
+
+h1, h2, h3 {
+    color: #343a40;
+    text-align: center;
+    margin-bottom: 25px;
+    margin-top: 0;
+}
+
+/* =========================================
+   FORMULARIOS Y CAJAS DE TEXTO
+========================================= */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #495057;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+/* =========================================
+   BOTONES
+========================================= */
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.3s ease;
+    box-sizing: border-box;
+    margin-top: 10px;
+}
+
+.btn-login { background-color: #0d6efd; }
+.btn-login:hover { background-color: #0b5ed7; }
+
+.btn-registro, .btn-guardar { background-color: #198754; }
+.btn-registro:hover, .btn-guardar:hover { background-color: #157347; }
+
+.btn-volver { background-color: #6c757d; }
+.btn-volver:hover { background-color: #5c636a; }
+
+.btn-logout { background-color: #dc3545; width: auto; padding: 8px 15px; margin-top: 0; }
+.btn-logout:hover { background-color: #bb2d3b; }
+
+/* =========================================
+   ALERTAS Y MENSAJES
+========================================= */
+.alerta {
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.alerta-exito {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border: 1px solid #badbcc;
+}
+
+.alerta-error {
+    background-color: #f8d7da;
+    color: #842029;
+    border: 1px solid #f5c2c7;
+}
+
+/* =========================================
+   ELEMENTOS ESPECÍFICOS DEL PERFIL
+========================================= */
+.cabecera-perfil {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.cabecera-perfil h2 { margin-bottom: 0; }
+
+.info-estatica {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 25px;
+    border-left: 4px solid #0d6efd;
+}
+
+.info-estatica p { margin: 5px 0; color: #495057; }
+.info-estatica strong { color: #212529; }
+
+.enlaces { text-align: center; margin-top: 20px; font-size: 0.9em; }
+.enlaces a { color: #0d6efd; text-decoration: none; font-weight: bold; }
+.enlaces a:hover { text-decoration: underline; }
